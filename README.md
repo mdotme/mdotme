@@ -1,7 +1,7 @@
 Just a dev who enjoys coding... _Messing with Rust nowadays_
 
 ### 🦀 Rust projects
-- [Rust File Server](https://github.com/mdotme/rust-file-server): A small CLI program that serves a local directory over HTTP
+- [Rust File Server](https://github.com/mdotme/rust-file-server) - A small CLI program that serves a local directory over HTTP
 
 ### ✨ Repos worth mentioning
 - [Nuxt Starter](https://github.com/mdotme/nuxt-starter) - Boilerplate template for starting Nuxt4 projects with Vite, TypeScript, ESLint, Tailwind CSS and Nuxt UI
