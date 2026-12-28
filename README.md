@@ -1,6 +1,12 @@
-[![mdotme Nuxter profile](https://nuxters.nuxt.com/card/mdotme/og.png)](https://nuxters.nuxt.com/mdotme)
+Just a dev who enjoys coding... _Messing with Rust nowadays_
 
-Just a dev who enjoys coding...
+### 🦀 Rust projects
+- [Rust File Server](https://github.com/mdotme/rust-file-server): A small CLI program that serves a local directory over HTTP
+
+### ✨ Repos worth mentioning
+- [Nuxt Starter](https://github.com/mdotme/nuxt-starter) - Boilerplate template for starting Nuxt4 projects with Vite, TypeScript, ESLint, Tailwind CSS and Nuxt UI
+- [Dotfiles](https://github.com/mdotme/dotfiles) - All of my _dotfiles_ configs live here (neovim, ghostty, tmux, etc. you name it)
+- [S3 Image Optimizer](https://github.com/mdotme/s3-image-optimizer) - S3 Image Optimizer Microservice for Minio + RabbitMQ written in Bun
 
 <!--
 **mdotme/mdotme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
